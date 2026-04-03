@@ -1,0 +1,158 @@
+Shape: (4966, 6)
+
+Top 5 specialties for classification:
+   1088  Surgery
+    371  Cardiovascular / Pulmonary
+    355  Orthopedic
+    273  Radiology
+    224  Gastroenterology
+Total: 2311
+
+======================================================================
+SAMPLE: Surgery
+======================================================================
+PREOPERATIVE DIAGNOSES,1.  Open wound from right axilla to abdomen with a prosthetic vascular graft, possibly infected.,2.  Diabetes.,3.  Peripheral vascular disease.,POSTOPERATIVE DIAGNOSES,1.  Open wound from right axilla to abdomen with a prosthetic vascular graft, possibly infected.,2.  Diabetes.,3.  Peripheral vascular disease.,OPERATIONS,1.  Wound debridement with removal of Surgisis xenograft and debridement of skin and subcutaneous tissue.,2.  Secondary closure of wound, complicated.,3.  VAC insertion.,DESCRIPTION OF PROCEDURE:,  After obtaining an informed consent, the patient was brought to the operating room where a general anesthetic was given.  A time-out process was followed.  All the staples holding the xenograft were removed as well as all the dressings and the area was pre
+
+======================================================================
+SAMPLE: Cardiovascular / Pulmonary
+======================================================================
+DESCRIPTION:,1.  Normal cardiac chambers size.,2.  Normal left ventricular size.,3.  Normal LV systolic function.  Ejection fraction estimated around 60%.,4.  Aortic valve seen with good motion.,5.  Mitral valve seen with good motion.,6.  Tricuspid valve seen with good motion.,7.  No pericardial effusion or intracardiac masses.,DOPPLER:,1.  Trace mitral regurgitation.,2.  Trace tricuspid regurgitation.,IMPRESSION:,1.  Normal LV systolic function.,2.  Ejection fraction estimated around 60%.,
+
+======================================================================
+SAMPLE: Orthopedic
+======================================================================
+PREOPERATIVE DIAGNOSIS: , Wrist ganglion.,POSTOPERATIVE DIAGNOSIS: , Wrist ganglion.,TITLE OF PROCEDURE: , Excision of dorsal wrist ganglion.,PROCEDURE: , After administering appropriate antibiotics and general anesthesia, the upper extremity was prepped and draped in the usual standard fashion.  The arm was exsanguinated with an Esmarch and tourniquet inflated to 250 mmHg.  I made a transverse incision directly over the ganglion.  Dissection was carried down through the extensor retinaculum, identifying the 3rd and the 4th compartments and retracting them.  I then excised the ganglion and its stalk.  In addition, approximately a square centimeter of the dorsal capsule was removed at the origin of stalk, leaving enough of a defect to prevent formation of a one-way valve.  We then identifie
+
+======================================================================
+SAMPLE: Radiology
+======================================================================
+INDICATION:,  Prostate Cancer.,TECHNIQUE:,  3.5 hours following the intravenous administration of 26.5 mCi of Technetium 99m MDP, the skeleton was imaged in the anterior and posterior projections.,FINDINGS:,  There is a focus of abnormal increased tracer activity overlying the right parietal region of the skull.  The uptake in the remainder of the skeleton is within normal limits.  The kidneys image normally.  There is increased activity in the urinary bladder suggesting possible urinary retention.,CONCLUSION:,1.  Focus of abnormal increased tracer activity overlying the right parietal region of the skull.  CT scanning of magnetic resonance imaging of the skull and brain could be done for further assessment if it is clinically indicated.,2.  There is probably some degree of urinary retenti
+
+======================================================================
+SAMPLE: Gastroenterology
+======================================================================
+HISTORY OF PRESENT ILLNESS: , Patient is a 40-year-old white female visiting with her husband complaining of the onset of nausea and vomiting approximately at 11 p.m. last night, after she states she drank "lots of red wine."  She states after vomiting, she felt "fine through the night," but woke with more nausea and vomiting and diaphoresis.  She states she has vomited approximately 20 times today and has also had some slight diarrhea.  She denies any sore throat or cough.  She states no one else at home has been ill.  She has not taken anything for her symptoms.,MEDICATIONS: , Currently the patient is on fluoxetine for depression and Zyrtec for environmental allergies.,ALLERGIES: , SHE HAS NO KNOWN DRUG ALLERGIES.,SOCIAL HISTORY:,  The patient is married and is a nonsmoker, and lives wit
+
+
+======================================================================
+SURGERY vs ORTHOPEDIC COMPARISON
+======================================================================
+
+Words with highest Orthopedic/Surgery frequency ratio:
+  sprain                    orth_rate=0.082  surg_rate=0.001  ratio=88.88
+  musculoskeletal           orth_rate=0.076  surg_rate=0.000  ratio=82.75
+  noncontributory           orth_rate=0.065  surg_rate=0.000  ratio=70.49
+  reflexes                  orth_rate=0.082  surg_rate=0.002  ratio=44.44
+  gait                      orth_rate=0.124  surg_rate=0.004  ratio=33.71
+  signal                    orth_rate=0.110  surg_rate=0.004  ratio=29.88
+  social                    orth_rate=0.107  surg_rate=0.004  ratio=29.12
+  strength                  orth_rate=0.180  surg_rate=0.006  ratio=28.02
+  annular                   orth_rate=0.070  surg_rate=0.003  ratio=25.54
+  radicular                 orth_rate=0.068  surg_rate=0.003  ratio=24.52
+  walk                      orth_rate=0.076  surg_rate=0.004  ratio=20.69
+  denies                    orth_rate=0.166  surg_rate=0.008  ratio=20.09
+  marrow                    orth_rate=0.070  surg_rate=0.004  ratio=19.15
+  heent                     orth_rate=0.068  surg_rate=0.004  ratio=18.39
+  neurological              orth_rate=0.065  surg_rate=0.004  ratio=17.62
+  tenderness                orth_rate=0.161  surg_rate=0.009  ratio=17.47
+  ligamentous               orth_rate=0.062  surg_rate=0.004  ratio=16.86
+  axial                     orth_rate=0.104  surg_rate=0.006  ratio=16.20
+  intervertebral            orth_rate=0.056  surg_rate=0.004  ratio=15.32
+  protrusion                orth_rate=0.070  surg_rate=0.005  ratio=15.32
+  tingling                  orth_rate=0.070  surg_rate=0.005  ratio=15.32
+  allergies                 orth_rate=0.155  surg_rate=0.011  ratio=14.05
+  knees                     orth_rate=0.093  surg_rate=0.007  ratio=12.64
+  arthrosis                 orth_rate=0.056  surg_rate=0.005  ratio=12.26
+  sensory                   orth_rate=0.135  surg_rate=0.014  ratio=9.81
+  walking                   orth_rate=0.090  surg_rate=0.009  ratio=9.81
+  series                    orth_rate=0.152  surg_rate=0.016  ratio=9.74
+  reports                   orth_rate=0.070  surg_rate=0.007  ratio=9.58
+  bulging                   orth_rate=0.079  surg_rate=0.008  ratio=9.53
+  states                    orth_rate=0.287  surg_rate=0.030  ratio=9.47
+
+Top distinctive words for Cardiovascular:
+  exercise                  rate=0.164  surg_rate=0.001  ratio=178.89
+  mellitus                  rate=0.102  surg_rate=0.001  ratio=111.44
+  predicted                 rate=0.100  surg_rate=0.001  ratio=108.51
+  palpitations              rate=0.084  surg_rate=0.001  ratio=90.91
+  calcific                  rate=0.078  surg_rate=0.001  ratio=85.05
+  spect                     rate=0.078  surg_rate=0.000  ratio=85.05
+  fatigue                   rate=0.075  surg_rate=0.001  ratio=82.11
+  musculoskeletal           rate=0.073  surg_rate=0.000  ratio=79.18
+  gated                     rate=0.070  surg_rate=0.000  ratio=76.25
+  wheezes                   rate=0.067  surg_rate=0.001  ratio=73.32
+  myoview                   rate=0.067  surg_rate=0.000  ratio=73.32
+  heard                     rate=0.067  surg_rate=0.001  ratio=73.32
+  died                      rate=0.065  surg_rate=0.000  ratio=70.38
+  albuterol                 rate=0.062  surg_rate=0.001  ratio=67.45
+  wheezing                  rate=0.059  surg_rate=0.001  ratio=64.52
+
+Top distinctive words for Radiology:
+  meds                      rate=0.168  surg_rate=0.001  ratio=183.33
+  responses                 rate=0.136  surg_rate=0.000  ratio=147.46
+  etoh                      rate=0.128  surg_rate=0.001  ratio=139.49
+  uihc                      rate=0.121  surg_rate=0.000  ratio=131.52
+  coord                     rate=0.117  surg_rate=0.000  ratio=127.53
+  reflexes                  rate=0.223  surg_rate=0.002  ratio=121.55
+  comparison                rate=0.106  surg_rate=0.001  ratio=115.58
+  calcific                  rate=0.106  surg_rate=0.001  ratio=115.58
+  attenuation               rate=0.106  surg_rate=0.001  ratio=115.58
+  spect                     rate=0.103  surg_rate=0.000  ratio=111.59
+  person                    rate=0.103  surg_rate=0.001  ratio=111.59
+  illicit                   rate=0.099  surg_rate=0.001  ratio=107.60
+  dysarthria                rate=0.092  surg_rate=0.000  ratio=99.63
+  drift                     rate=0.092  surg_rate=0.000  ratio=99.63
+  myoview                   rate=0.088  surg_rate=0.000  ratio=95.65
+
+Top distinctive words for Neurology:
+  memory                    rate=0.336  surg_rate=0.001  ratio=365.92
+  reflexes                  rate=0.556  surg_rate=0.002  ratio=302.49
+  meds                      rate=0.251  surg_rate=0.001  ratio=273.22
+  died                      rate=0.238  surg_rate=0.000  ratio=258.58
+  responses                 rate=0.229  surg_rate=0.000  ratio=248.83
+  illicit                   rate=0.211  surg_rate=0.001  ratio=229.31
+  dysarthria                rate=0.211  surg_rate=0.000  ratio=229.31
+  person                    rate=0.202  surg_rate=0.001  ratio=219.55
+  uihc                      rate=0.197  surg_rate=0.000  ratio=214.67
+  drift                     rate=0.193  surg_rate=0.000  ratio=209.79
+  coord                     rate=0.193  surg_rate=0.000  ratio=209.79
+  etoh                      rate=0.188  surg_rate=0.001  ratio=204.91
+  cognitive                 rate=0.179  surg_rate=0.000  ratio=195.16
+  coordination              rate=0.166  surg_rate=0.000  ratio=180.52
+  gait                      rate=0.641  surg_rate=0.004  ratio=174.42
+
+
+Surgery breakdown by sub-type (based on keyword analysis):
+  ortho-like: 408 / 1088 (37.5%)
+  cardio-like: 491 / 1088 (45.1%)
+  gastro-like: 332 / 1088 (30.5%)
+  neuro-like: 211 / 1088 (19.4%)
+
+
+Description column analysis:
+NaN count: 0
+
+  Surgery (showing 3 descriptions):
+     Austin & Youngswick bunionectomy with Biopro implant.  Screw fixation, left foot.
+     This patient has undergone cataract surgery, and vision is reduced in the operated eye due to presence of a secondary c
+     Youngswick osteotomy with internal screw fixation of the first right metatarsophalangeal joint of the right foot.
+
+  Cardiovascular / Pulmonary (showing 3 descriptions):
+     2-D M-Mode. Doppler.  
+     2-D Echocardiogram
+     2-D Echocardiogram
+
+  Orthopedic (showing 3 descriptions):
+     Youngswick osteotomy with internal screw fixation of the first right metatarsophalangeal joint of the right foot.
+     Austin & Youngswick bunionectomy with Biopro implant.  Screw fixation, left foot.
+     Consultation for wrist pain.
+
+  Radiology (showing 3 descriptions):
+     Ultrasound examination of the scrotum due to scrotal pain.  Duplex and color flow imaging as well as real time gray-sca
+     X-RAY of the soft tissues of the neck.
+     This is a 24-year-old pregnant patient to evaluate fetal weight and placental grade.
+
+  Gastroenterology (showing 3 descriptions):
+     This is a pleasant 50-year-old female who has undergone an APR secondary to refractory ulcerative colitis.  Overall, he
+     Upper endoscopy with foreign body removal (Penny in proximal esophagus).
+     Umbilical hernia repair. A standard curvilinear umbilical incision was made, and dissection was carried down to the her
